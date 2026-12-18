@@ -89,18 +89,14 @@ export function FeaturedCategories() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0A] via-[#0B0B0A]/35 to-[#0B0B0A]/65" />
 
             <div className="relative z-10 flex items-center justify-between">
-              <span className="font-mono text-[11px] tracking-[0.2em] text-[#E9A23B]">
-                {cat.editorialTag}
-              </span>
+           
               <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#F7F3EC]/20 bg-[#0B0B0A]/60 text-[#F7F3EC] backdrop-blur-md transition duration-300 group-hover:border-[#FF6633] group-hover:bg-[#FF6633] group-hover:text-[#0B0B0A]">
                 <ArrowUpRight className="h-4 w-4" />
               </span>
             </div>
 
             <div className="relative z-10">
-              <span className="pointer-events-none block font-display text-6xl font-extrabold leading-none text-[#F7F3EC]/10 transition-colors group-hover:text-[#FF6633]/25">
-                0{idx + 1}
-              </span>
+             
               <h3 className="-mt-3 font-display text-3xl font-extrabold tracking-tight text-[#F7F3EC] transition-colors group-hover:text-[#FF6633]">
                 {cat.name}
               </h3>
